@@ -14,7 +14,7 @@
     {
       "type": "fetch",
       "endpoint": {
-        "url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/\"{{season}}\"/standings?live=false",
+        "url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/\"{{season}}\"/standings",
         "description": "Premier League standings for a specific season (competition 8).",
         "method": "GET",
         "headers": {
